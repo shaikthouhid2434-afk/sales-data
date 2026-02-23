@@ -16,6 +16,7 @@ if uploaded_file:
         if uploaded_file.name.endswith(".csv"):
             df = pd.read_csv(uploaded_file, low_memory=False)
         else:
+    
             df = pd.read_excel(uploaded_file)
 
     st.success(f"✅ File uploaded successfully with {len(df)} rows")
